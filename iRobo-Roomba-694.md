@@ -50,5 +50,5 @@
 * **iRobot Official Listing:** Available at select authorized retailers.
 * **Standard MSRP:** ~$274.99 USD *(Retail prices typically range between $179.99 and $274.99 depending on seller promotions and seasonal discounts).*
 
-<img width="300" height="500" alt="Roomba" src="https://github.com/user-attachments/assets/36ed8f4a-c079-4205-8408-fccd24985358" />
+<img width="500"  alt="Roomba" src="https://github.com/user-attachments/assets/36ed8f4a-c079-4205-8408-fccd24985358" />
 
