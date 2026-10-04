@@ -33,7 +33,9 @@
 
 ---
 
-## Activity 2.1: Concept Design Table
+## Activity 2.1: Concept Design Ta
+<img width="1600" height="558" alt="func_tree" src="https://github.com/user-attachments/assets/3694771a-482a-4ae5-97ca-f8c7f44bdd4d" />
+ble
 
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
