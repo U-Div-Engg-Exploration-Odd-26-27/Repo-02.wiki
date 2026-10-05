@@ -43,5 +43,5 @@
 | **5** | Power & Charging | Float Sensor | Battery Holder | Drone Battery | Lead-Acid | 12V Li-ion Battery Pack |
 | **6** | Obstacle Detection | Ultrasonic Sensor | IR Sensor | Bumper Switch | LiDAR | HC-SR04 Sensors |
 
-
-[Function Tree](<img width="1600" height="558" alt="Functional Tree" src="https://github.com/user-attachments/assets/cec931e1-801e-45ad-9a58-a092c58770ee" />)
+## Function Tree
+(<img width="1600" height="558" alt="Functional Tree" src="https://github.com/user-attachments/assets/cec931e1-801e-45ad-9a58-a092c58770ee" />)
