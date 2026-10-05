@@ -29,20 +29,19 @@
 | **4** | **User Interface/ display** | Illuminated LED push button | OLED Display | Smartphone IOT control interface | Infrared IR remote control |
 | **5** | **Navigation/obstacle detection** | HC-SR04 Ultrasonic sensor | Limit switch | IR obstacle avoidance sensor | VL53L0X Time of flight laser sensor |
 | **6** | **Locomotion** | JGA25 12-V DC metal gear motor with wheel | N20 micro gear motar with encoder | 4 wheel drive rectangular robot | NEMA 17 stepper motor |
-| **7** | **Charging Method** | 3D printed circular robot | Laser cut acrylic robot | Aluminium robot | MDF wood circular robot |
+| **7** | **Charging Method** | 3D printed circular robot | Laser cut acrylic robot | Aluminium robot  | MDF wood circular robot |
 
 ---
+## Activity 4: Concept design Chart
 
-## Activity 2.1: Concept Design Ta
-<img width="1600" height="558" alt="func_tree" src="https://github.com/user-attachments/assets/3694771a-482a-4ae5-97ca-f8c7f44bdd4d" />
-ble
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Dirt Removal | Rotating Brush | Roller Brush | Mop Pad | Vacuum Suction | 12V Radial Blower Fan |
+| **2** | Dirt Collection | Vacuum Suction | Tank Collection | Absorbent Roll | Drainage Channel | Top-Loading Removable Dustbin Cassette |
+| **3** | Movement | Manual Push | Motorized Wheels | Caster Wheels | Track Drive | JGA25 High-Torque DC Motors |
+| **4** | Control & UI | Push Buttons | Switches | Microcontroller (ESP32) | Bluetooth Connect | ESP32 + LCD Display |
+| **5** | Power & Charging | Float Sensor | Battery Holder | Drone Battery | Lead-Acid | 12V Li-ion Battery Pack |
+| **6** | Obstacle Detection | Ultrasonic Sensor | IR Sensor | Bumper Switch | LiDAR | HC-SR04 Sensors |
 
-| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Dirt Removal** | Rotating Brush | Roller Brush | Mop Pad | Vacuum Suction |
-| **2** | **Water Dispensing** | Simple Flow | Water Pump | Spray Nozzle | Drip System |
-| **3** | **Dirt Water Collection** | Vacuum Suction | Tank Collection | Absorbent Roll | Drainage Channel |
-| **4** | **Movement** | Manual Push | Motorized Wheels | Caster Wheels | Track Drive |
-| **5** | **Control** | Push Buttons | Switches | Microcontroller (ESP32) | Bluetooth Connect |
-| **6** | **Water Level Detection** | Float Sensor | Ultrasonic Sensor | Conductive Sensor | Pressure Sensor |
-| **7** | **Obstacle Detection** | Ultrasonic Sensor (HC-SR04) | IR Sensor | Bumper Switch | LiDAR |
+
+<img width="1600" height="558" alt="Functional Tree" src="https://github.com/user-attachments/assets/cec931e1-801e-45ad-9a58-a092c58770ee" />
