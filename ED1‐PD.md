@@ -27,7 +27,7 @@
 
 ## Problem Definintion
 
-To design and develop a compact, portable and low cost floor cleaning robot that can automatically sweep and mop smooth indoor floors with minimal human intervention. The robot should be lightweight, operate safely on a rechargeable 12V battery, detect and avoid obstacles, collect dust, and mop the floor using a controlled water supply. It should have a compact circular design with a height below 10cm so that it can clean under furniture, while providing at least 2 hours of continuous operation within a limited manufacturing budget.
+To design and develop a compact, portable and low cost floor cleaning robot that can automatically vaccum indoor floors with minimal human intervention. The robot should be lightweight, operate safely on a rechargeable 12V battery, detect and avoid obstacles, collect dust, and mop the floor using a controlled water supply. It should have a compact circular design with a height below 15cm so that it can clean under furniture, while providing at least 2 hours of continuous operation within a limited manufacturing budget.
 
 **1. OBJECTIVES:** Develop a low-cost automatic floor cleaning machine that efficiently cleans smooth indoor floors with minimal human intervention, using an effective brush mechanism and dust collection system, while achieving long operating time, adequate cleaning coverage, low noise, efficient filtration, and safe 12 V operation.
 To develop a low-cost automatic floor cleaning machine that efficiently cleans smooth indoor floors with minimal human intervention.
