@@ -44,7 +44,6 @@ To develop a low-cost automatic floor cleaning machine that efficiently cleans s
 **2. FUNCTIONS:** To develop a floor cleaning machine that can sweep and collect dust, use a rotating brush mechanism, store the collected dust, detect obstacles, operate continuously, control operating noise, clean the required floor area, filter exhaust air, maintain the required brush speed, and prevent the machine from getting stuck.
 The machine should be capable of sweeping and collecting dust from smooth indoor floors.
 
-    The machine should mop the floor using a controlled water supply system.
 
     The machine should utilize a rotating brush mechanism for active debris agitation.
 
